@@ -1,0 +1,30 @@
+{
+  "title": "Build with Gemini 4",
+  "event": "Build with Gemini 4",
+  "type": "Workshop",
+  "location": "Gandhinagar, India",
+  "date": "2026-12-13",
+  "speakers": [
+    "Mehul Patel"
+  ],
+  "topics": [
+    "Cloud",
+    "AI Agents",
+    "Workshop",
+    "Gemini",
+    "Gemini 4",
+    "Build with Gemini 4",
+    "Community",
+    "Google Deep Mind",
+    "Google Cloud"
+  ],
+  "links": [
+    {
+      "type": "event",
+      "label": "Event Page",
+      "url": "https://luma.com/laeqaihv"
+    }
+  ],
+  "poster": "event/poster.avif",
+  "updated": "2026-12-07"
+}
