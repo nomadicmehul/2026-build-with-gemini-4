@@ -1,7 +1,17 @@
 <!-- event:start — generated from event.json by .github/scripts/event_info.py; change it with an “[event]” issue -->
-# Event demo
 
-Event details appear here once they're published from [Demo Studio](https://nomadicmehul.dev/demo-studio.html).
+<p align="center"><img src="event/poster.avif" alt="Build with Gemini 4 poster" width="760"></p>
+
+# Build with Gemini 4
+
+**Workshop** at **Build with Gemini 4** · 📅 Sun, 13 Dec 2026 · 📍 Gandhinagar, India
+
+🎤 Mehul Patel
+
+**[🌐 Event Page](https://luma.com/laeqaihv)**
+
+`Cloud` `AI Agents` `Workshop` `Gemini` `Gemini 4` `Build with Gemini 4` `Community` `Google Deep Mind` `Google Cloud`
+
 <!-- event:end -->
 
 ## Demo
